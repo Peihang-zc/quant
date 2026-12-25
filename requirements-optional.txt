@@ -1,0 +1,3 @@
+# 可选：Qiskit + Qiskit Aer 稳定后端（体积较大，按需安装）
+qiskit>=1.0
+qiskit-aer>=0.14

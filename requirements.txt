@@ -1,0 +1,12 @@
+numpy>=1.24
+scipy>=1.11
+streamlit>=1.30
+matplotlib>=3.8
+
+# 中性原子物理底座（工业标准，Pasqal）
+pulser>=1.10
+qutip>=5.0
+
+# 量子纠错（Google/QuEra 同款）
+stim>=1.13
+pymatching>=2.2
